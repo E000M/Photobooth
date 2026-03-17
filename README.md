@@ -30,3 +30,5 @@ https://e000m.github.io/Photobooth/
 - CSS3
 - JavaScript
 
+
+😊 + 📸 = 🎉
