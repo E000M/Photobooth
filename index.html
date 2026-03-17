@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital Camera - Photo Booth</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Add confetti library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+  <!-- Top navigation pill -->
+  <header class="topbar">
+    <button class="logo" id="logoBtn" data-page="home">photobooth</button>
+    <nav class="nav-pill" role="navigation">
+      <ul class="nav-list">
+        <li><button class="nav-btn active" data-page="home">Home</button></li>
+        <li><button class="nav-btn" data-page="about">About</button></li>
+        <li><button class="nav-btn" data-page="gallery">Gallery</button></li>
+        <li><button class="nav-btn" data-page="privacy">Privacy Policy</button></li>
+        <li><button class="nav-btn" data-page="contact">Contact</button></li>
+      </ul>
+    </nav>
+    <a href="https://github.com/E000M" class="github-icon" target="_blank" aria-label="GitHub">
+      <i class="fab fa-github"></i>
+    </a>
+  </header>
+
+  <!-- Main camera area -->
+  <main class="stage">
+
+    <section class="camera-wrap">
+
+      <!-- Background camera image -->
+      <div class="camera-art">
+       
+        <div class="camera-screen" id="cameraScreen">
+          <!-- VIDEO inserted inside -->
+          <video id="cameraVideo" autoplay playsinline></video>
+          <!-- Black screen when off (no text) -->
+          <div class="screen-text" id="screenText"></div>
+          <!-- Countdown overlay -->
+          <div class="countdown-overlay" id="countdownOverlay"></div>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="camera-controls">
+        <button id="filtersBtn" class="control-btn">Filters</button>
+        <button id="flipBtn" class="control-btn">Flip</button>
+        <button id="startBtn" class="control-btn">Start Photo Booth</button>
+      </div>
+
+      <!-- Filter panel -->
+      <div class="filter-panel" id="filterPanel" aria-hidden="true">
+        <h4>Filters</h4>
+        <ul>
+          <li><button class="filter-option" data-filter="none">None</button></li>
+          <li><button class="filter-option" data-filter="sepia(60%)">Retro</button></li>
+          <li><button class="filter-option" data-filter="grayscale(100%)">Mono</button></li>
+          <li><button class="filter-option" data-filter="blur(1px) brightness(120%)">Soft</button></li>
+          <li><button class="filter-option" data-filter="sepia(100%) hue-rotate(300deg)">Vintage</button></li>
+          <li><button class="filter-option" data-filter="sepia(50%) contrast(120%) saturate(150%) hue-rotate(10deg)">PhotoBooth</button></li>
+          <li><button class="filter-option" data-filter="brightness(110%) contrast(110%)">Cool</button></li>
+          <li><button class="filter-option" data-filter="contrast(130%)">Dramatic</button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pages -->
+    <section class="page-panel">
+      <article id="home" class="page active">
+        <h2>Welcome to photobooth! </h2>
+        <p>This is a functional digital camera interface with photo booth mode.</p>
+        <p>Click "Start Photo Booth" to begin a 4-photo countdown session.</p>
+        <p> <strong>Bonus:</strong> Click the "photobooth" logo at the top left for a surprise!</p>
+      </article>
+
+      <article id="about" class="page">
+        <h2>About</h2>
+        <p>A playful web experiment I created to explore interactive camera effects and improve my front-end skills.</p>
+        <p>Features:</p>
+        <ul>
+          <li>Photo Booth mode with countdown</li>
+          <li>Real-time camera preview</li>
+          <li>Multiple photo filters</li>
+          <li>Front/Back camera switching</li>
+          <li>Photo gallery with downloads</li>
+          <li>Fun confetti surprise when clicking the logo!</li>
+        </ul>
+      </article>
+
+      <article id="gallery" class="page">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-container" id="galleryContainer">
+          <p class="empty-gallery">No photos yet. Take some photos using the camera!</p>
+        </div>
+        <div class="gallery-controls" id="galleryControls" style="display: none;">
+          <button id="downloadAllBtn" class="control-btn">Download All Photos</button>
+          <button id="clearGalleryBtn" class="control-btn">Clear Gallery</button>
+        </div>
+      </article>
+
+      <article id="privacy" class="page">
+        <h2>Privacy Policy</h2>
+        <p>Your privacy is important to us. This application:</p>
+        <ul>
+          <li>Only accesses your camera when you allow it</li>
+          <li>Processes all photos locally in your browser</li>
+          <li>Does not upload any photos to servers</li>
+          <li>Does not store any personal information</li>
+        </ul>
+      </article>
+
+      <article id="contact" class="page">
+        <h2>Contact</h2>
+        <p>Created by Elsa Murati</p>
+        <p>Follow me on GitHub: @E000M </p>
+        
+        
+      </article>
+    </section>
+  </main>
+
+  <footer class="credit">Made by EM.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
