@@ -18,9 +18,11 @@ A fun, web-based photobooth application that captures four photos in sequence an
 - **Confetti Celebration**: Fun confetti animation when clicking the logo
 - **Smooth Animations**: Buttons and cards with hover effects
 
-## Live Demo
+## Live Demo 
 
 https://e000m.github.io/Photobooth/
+
+**Best viewed on laptop or desktop** - This application is optimized for larger screens to ensure all camera controls and gallery features display properly.
 
 ## Technologies Used
 
